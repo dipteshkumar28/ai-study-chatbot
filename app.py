@@ -774,7 +774,7 @@ if not DEPS_OK:
 st.markdown(f"""
 <div class="hero">
     <h1>📚 AI Study Buddy</h1>
-    <p>Welcome back, <b>{st.session_state.username}</b>! Upload notes → get summaries, flashcards, adaptive quizzes, voice tutoring, and real-time AI answers.</p>
+    <p>Welcome back, <b>{st.session_state.username}</b>!!!  Upload notes → get summaries, flashcards, adaptive quizzes, voice tutoring, and real-time AI answers.</p>
 </div>
 """, unsafe_allow_html=True)
 
@@ -936,7 +936,7 @@ with tab_sum:
             file_name=f"summary_{st.session_state.active_doc or 'doc'}.txt", mime="text/plain")
     else:
         if not gen_summary:
-            st.markdown('<div class="card" style="text-align:center;padding:36px;color:var(--muted);">Click <b>Generate</b> to produce an AI-powered summary.</div>', unsafe_allow_html=True)
+            st.markdown('<div class="card" style="text-align:center;padding:36px;color:var(--muted);">Click <b>Generate</b> to produce an summary.</div>', unsafe_allow_html=True)
 
 # ════════════════════════════════════════════════════════════════════════════
 # TAB 2 – FLASHCARDS
@@ -1359,7 +1359,7 @@ with tab_notes:
     st.markdown('<div class="section-label">📝 Revision Notes</div>', unsafe_allow_html=True)
     c1, c2 = st.columns([3, 1])
     with c2:
-        gen_notes = st.button("🤖 AI-Generate Notes", key="btn_gen_notes")
+        gen_notes = st.button("🤖 AI-Generated Notes", key="btn_gen_notes")
     if gen_notes:
         if not st.session_state.api_key:
             st.warning("Enter your API key first.")
